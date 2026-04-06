@@ -1,0 +1,2 @@
+experiment_id,experiment_name,start_date,end_date,primary_metric,hypothesis
+onboarding_v2_jan24,New onboarding flow v2 with guided tour and promo,2024-02-01,2024-03-31,signup_to_first_completed,New 3-step onboarding with -50% promo reduces signup-to-first_completed drop-off by >= 5pp
